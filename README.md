@@ -25,10 +25,6 @@ You can view and test the complete circuit simulation directly on Tinkercad:
 
 ### Circuit Schematic
 ![Circuit Diagram](Smashing%20Gaaris-Rottis.png)
-
-### Simulation Demo Video
-![Simulation Demo](video_2026-07-24_18-04-30.gif)
-
 ---
 
 ## 🚀 How It Works
